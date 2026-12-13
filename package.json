@@ -18,6 +18,11 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "node-html-to-image": "^6.2.0"
+    "node-html-to-image": "^6.2.0",
+    "sharp": "^0.35.5",
+    "svg-to-png": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6"
   }
 }
